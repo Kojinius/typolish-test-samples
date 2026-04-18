@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAYOUT-01 レイアウト問題サンプル</title>
+<style>
+  body { font-family: 'Zen Kaku Gothic New', sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #222; }
+  h1 { font-size: 14px; margin-bottom: 2px; }
+  h2 { font-size: 36px; margin-top: 2px; margin-bottom: 40px; }
+  h3 { font-size: 13px; line-height: 1; margin-bottom: 0; }
+  .intro { font-size: 22px; line-height: 1.1; margin: 0; }
+  .body-text { font-size: 11px; line-height: 2.5; margin-top: 40px; }
+  .price-table { margin-top: 48px; }
+  .price-table h3 { font-size: 18px; }
+  .price-row { display: flex; gap: 4px; padding: 2px 0; }
+  .price-row span:first-child { width: 60px; }
+  .price-row span:last-child { width: 300px; text-align: left; }
+  .cta-wrap { margin-top: 48px; }
+  .cta { display: inline-block; padding: 4px 6px; background: #1a5490; color: white; font-size: 10px; text-decoration: none; }
+  .footer { margin-top: 80px; font-size: 10px; color: #999; }
+  .lonely { margin-left: 2px; }
+</style>
+</head>
+<body>
+
+<h1>新製品のご案内</h1>
+<h2>Product
+Launch</h2>
+
+<p class="intro">
+本日よりプロフェッショナル向け
+の新プランを販売開始しま
+した。
+</p>
+
+<div class="body-text">
+<h3>特徴</h3>
+<p>高度な解析機能と直感的なUIを兼ね備えたプロフェッショナル向けの製品です。大量のデータも高速に処理できます。</p>
+
+<h3>対応デバイス</h3>
+<p class="lonely">デスクトップ、ノートPC、タブレット、スマートフォン。</p>
+</div>
+
+<div class="price-table">
+<h3>料金プラン</h3>
+<div class="price-row"><span>Basic</span><span>¥2,980/月 個人向け</span></div>
+<div class="price-row"><span>Pro</span><span>    ¥9,800/月    中小企業向け</span></div>
+<div class="price-row"><span>Enterprise</span><span>お問い合わせ 大規模組織向け</span></div>
+</div>
+
+<div class="cta-wrap">
+<a class="cta" href="#">今すぐ購入</a>
+</div>
+
+<div class="footer">
+本サイトはTypolishのAIチェック機能をテストする目的で作成された架空のサンプルです。
+</div>
+
+</body>
+</html>

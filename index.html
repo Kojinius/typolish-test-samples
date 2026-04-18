@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typolish テストサンプル集</title>
+<style>
+  body { font-family: 'Zen Kaku Gothic New', sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.8; color: #2b2316; background: #faf7f2; }
+  h1 { font-size: 28px; color: #e86c00; border-bottom: 2px solid #e86c00; padding-bottom: 8px; }
+  h2 { font-size: 18px; margin-top: 32px; color: #555; }
+  .sample-card { background: white; border: 1px solid #eadfd0; border-radius: 8px; padding: 20px; margin: 16px 0; }
+  .sample-card h3 { margin-top: 0; font-size: 17px; color: #2b2316; }
+  .sample-card p { font-size: 13px; color: #666; margin: 6px 0; }
+  .sample-card a { display: inline-block; margin-top: 8px; margin-right: 8px; padding: 6px 14px; background: #e86c00; color: white; text-decoration: none; border-radius: 4px; font-size: 13px; }
+  .sample-card a.secondary { background: #888; }
+  code { background: #f0ebe0; padding: 2px 6px; border-radius: 3px; font-size: 12px; }
+  .footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #eadfd0; font-size: 12px; color: #999; }
+</style>
+</head>
+<body>
+
+<h1>🧷 Typolish テストサンプル集</h1>
+
+<p>
+Typolish の AIチェック機能（AIプルーフリーダー）をテストするためのサンプルページ集です。
+誤字・文法ミス・レイアウト問題・アクセシビリティ違反・複合誤りを含んだ5種のサンプルを提供します。
+</p>
+
+<h2>使い方</h2>
+<ol>
+  <li>下の各サンプルの <strong>ページを開く</strong> をクリックして、Typolish の URLキャプチャ機能にそのURLを貼り付けます</li>
+  <li>Proof として取り込んだら、「AIチェック」ボタンで解析します</li>
+  <li>Lv2（原稿あり）モードをテストしたい場合は、<strong>原稿を見る</strong> をクリックして、正解テキストを Typolish の「原稿テキスト」フィールドに貼り付けます</li>
+</ol>
+
+<h2>サンプル一覧</h2>
+
+<div class="sample-card">
+  <h3>TYPO-01 誤字・表記ゆれ</h3>
+  <p>IT製品紹介ページ。ユーザ/ユーザーの表記ゆれ、カタカナ語の脱字、単純なタイポを10件含む。</p>
+  <a href="samples/typo.html">ページを開く</a>
+  <a class="secondary" href="samples/typo.answer.txt">原稿を見る</a>
+</div>
+
+<div class="sample-card">
+  <h3>GRAMMAR-01 文法ミス</h3>
+  <p>研修案内ページ。ら抜き言葉、敬語の重複、助詞誤用、冗長表現など文法系の誤りを10件以上含む。</p>
+  <a href="samples/grammar.html">ページを開く</a>
+  <a class="secondary" href="samples/grammar.answer.txt">原稿を見る</a>
+</div>
+
+<div class="sample-card">
+  <h3>LAYOUT-01 レイアウト・タイポグラフィ</h3>
+  <p>新製品案内。見出し階層の崩壊、不自然な改行、フォントサイズ不統一、視覚的整列ミスなど8件。</p>
+  <a href="samples/layout.html">ページを開く</a>
+  <a class="secondary" href="samples/layout.answer.txt">原稿を見る</a>
+</div>
+
+<div class="sample-card">
+  <h3>CONTRAST-01 アクセシビリティ</h3>
+  <p>お問い合わせフォーム。コントラスト比不足、小さすぎるフォント、フォーカス枠なしなど8件。</p>
+  <a href="samples/contrast.html">ページを開く</a>
+  <a class="secondary" href="samples/contrast.answer.txt">原稿を見る</a>
+</div>
+
+<div class="sample-card">
+  <h3>FLYER-01 複合（チラシ型）</h3>
+  <p>春のお花見フェアチラシ。存在しない日付、桁不足の電話番号、矛盾する案内、脱字など10件の複合ミス。</p>
+  <a href="samples/flyer.html">ページを開く</a>
+  <a class="secondary" href="samples/flyer.answer.txt">原稿を見る</a>
+</div>
+
+<div class="footer">
+<p>
+<strong>重要</strong>: 本サイト上のすべてのコンテンツは、Typolish の AI校正機能をテストする目的で作成された<em>架空のサンプル</em>です。
+実在のサービス・イベント・企業・個人とは一切関係ありません。
+</p>
+<p>
+<a href="https://typolish.com">Typolish</a> — ビジュアル校正・プルーフィングツール
+</p>
+</div>
+
+</body>
+</html>
